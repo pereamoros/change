@@ -3,84 +3,21 @@
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-    http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+    http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
+    xmlns:xhtml="http://www.w3.org/1999/xhtml">
     
     <url>
-        <loc>https://www.petitsdetalls.org/</loc>
+        <loc>https://www.team-building-sostenibilidad.com/</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://www.team-building-sostenibilidad.com/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.team-building-sostenibilidad.com/sustainable-team-building" />
+        <lastmod>2025-09-26</lastmod>
+        <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://www.petitsdetalls.org/es</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/equip</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/equipo</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/projectes</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/proyectos</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/mupenzi</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/mupenzi-es</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/smiles-for-the-future</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/smiles-for-the-future-es</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/gomesi</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/gomesi-es</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/omukisa</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/omukisa-es</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/abawala</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/abawala-es</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/collabora</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/colabora</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/fes-te-soci</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/hazte-socio</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/collaboracions</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/colaboraciones</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/publicacions</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/publicaciones</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/contacte</loc>
-    </url>
-    <url>
-        <loc>https://www.petitsdetalls.org/contacto</loc>
+        <loc>https://www.team-building-sostenibilidad.com/sustainable-team-building</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://www.team-building-sostenibilidad.com/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.team-building-sostenibilidad.com/sustainable-team-building" />
+        <lastmod>2025-09-26</lastmod>
+        <priority>1.0</priority>
     </url>
 </urlset>

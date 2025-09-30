@@ -1,11 +1,10 @@
 {
-    "require": {
-        "phpmailer/phpmailer": "^6.9",
-        "vlucas/phpdotenv": "^5.6",
-        "giggsey/libphonenumber-for-php": "^8.13",
-        "scss/scss": "^1.4"
-    },
-    "scripts": {
-        "sass": "sass css/main.scss css/main.css"
-    }
+  "require": {
+    "phpmailer/phpmailer": "^6.9",
+    "vlucas/phpdotenv": "^5.6",
+    "scss/scss": "^1.4"
+  },
+  "scripts": {
+    "sass": "sass styles/main.scss styles/main.css -w"
+  }
 }

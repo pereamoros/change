@@ -1,0 +1,84 @@
+header {
+  position: relative;
+}
+
+nav.menu {
+  position: absolute;
+  top: 2rem;
+  z-index: 999;
+  color: var(--color-white);
+  font-size: 1rem;
+  font-weight: 700;
+
+  > ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+  }
+
+  > ul > li > a:not([class]) {
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+  }
+
+  > ul > li:hover > a:not([class]) {
+    border-bottom: 2px solid var(--primary-color-light);
+    color: var(--primary-color-light);
+  }
+}
+nav.menu.policies {
+  color: var(--text-color);
+  > ul > li:hover > a:not([class]) {
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--primary-color);
+  }
+}
+
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 53.125em) {
+  nav.menu {
+    top: calc(100% - 1px);
+    font-size: 14px;
+
+    ul {
+      padding: 1.25rem 0;
+    }
+  }
+
+  .languages {
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .languages__list {
+    display: flex;
+    flex-direction: row;
+    background-color: inherit;
+    padding: 0;
+    position: relative;
+    border: none;
+    border-radius: 0;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .toggleVisible {
+    display: block;
+    max-height: 62.5rem;
+    overflow-y: hidden;
+    transition: max-height 1s ease-out;
+  }
+  .toggleHidden {
+    max-height: 0;
+    overflow-y: hidden;
+    padding: 0;
+  }
+}

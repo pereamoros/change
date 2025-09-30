@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.team-building-sostenibilidad.com/sustainable-team-building#webpage",
+      "url": "https://www.team-building-sostenibilidad.com/sustainable-team-building",
+      "name": "Change - Sustainable Team Building",
+      "description": "Sustainable team building activity for companies, based on the Sustainable Development Goals (SDGs) and the 2030 Agenda.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.elmeetingpoint.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.team-building-sostenibilidad.com/sustainable-team-building#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.team-building-sostenibilidad.com/images/change-team-building-sustainability.webp",
+        "width": 2000,
+        "height": 1335
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.team-building-sostenibilidad.com/sustainable-team-building#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.team-building-sostenibilidad.com/sustainable-team-building"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Change - Sustainable Team Building",
+      "provider": {
+        "@type": "Organization",
+        "name": "Elmeetingpoint",
+        "url": "https://www.elmeetingpoint.com"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "España"
+        },
+        {
+          "@type": "Place",
+          "name": "Barcelona",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 41.3851,
+            "longitude": 2.1734
+          }
+        }
+      ],
+      "description": "Experiential team building activity for companies, based on the Sustainable Development Goals (SDGs) and the 2030 Agenda. CHANGE encourages collaboration, adaptability, and decision-making in dynamic environments. It is aimed at teams going through transformation, facing uncertainty, or looking to strengthen collective values. The activity can be tailored to different group sizes and customized according to the organization's goals. No technical equipment or special space is required, and it is designed for both indoor and outdoor settings.",
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.elmeetingpoint.com/#organization",
+      "name": "Elmeetingpoint",
+      "url": "https://www.elmeetingpoint.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.elmeetingpoint.com/images/logo/elmeetingpoint.png",
+        "width": 1437,
+        "height": 392
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+34 623 999 389",
+        "contactType": "Customer Service",
+        "areaServed": "ES",
+        "availableLanguage": ["es", "en", "ca"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What exactly is the CHANGE activity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CHANGE is an immersive experience based on the Sustainable Development Goals. It places teams in unexpected change scenarios that require adaptation, reorganization, and real-time decision-making. It encourages reflection on how to face global challenges from the reality of the company or team, with a sustainability-focused mindset."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it a competitive activity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, the goal is not to compete, but to collaborate. CHANGE emphasizes adaptation, collective action, and teamwork. It helps participants view change as a driver of innovation and sustainability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the activity last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Between 2 and 3 hours, including a final reflection session. The duration can be adjusted to the needs of the group."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the ideal group size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Groups of 12 to 40 people work best. However, it also works well with smaller teams (min. 5), and for larger groups, parallel worlds can be created to run the activity simultaneously."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can the activity be held and what is needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can take place indoors or outdoors, as long as there's enough open space for team movement and collaboration. No technical equipment is required — we provide everything needed. For outdoor settings, weather conditions should be considered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it a physical activity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's active, but not physically demanding. It is suitable for all audiences, regardless of physical condition."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a reflection component?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and it’s a key part. At the end, the experience is connected to the team’s reality, values, and current challenges. It also includes a reflection in terms of sustainability and the SDGs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What types of teams is the activity aimed at, and can it be customized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This activity is designed for teams undergoing change, facing uncertainty, or aiming to strengthen their adaptability and collaboration. It’s particularly suitable for organizations focused on sustainability and social impact. The content can be personalized to fit each company’s goals, challenges, and language — even including a strategic closing session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the 2030 Agenda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 2030 Agenda is a global action plan led by the United Nations. It sets out 17 Sustainable Development Goals (SDGs) to eliminate poverty, protect the planet, and ensure well-being for all by the year 2030."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can companies contribute to the SDGs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By adopting responsible practices aligned with the SDGs — from sustainable internal policies to impactful social initiatives. Integrating the SDGs into company culture boosts both reputation and team engagement."
+          }
+        }
+      ]
+    }
+  ]
+}

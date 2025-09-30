@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.team-building-sostenibilidad.com/#webpage",
+      "url": "https://www.team-building-sostenibilidad.com/",
+      "name": "Change - Team Building Sostenibilidad",
+      "description": "Actividad de team building sostenible para empresas, basada en los Objetivos de Desarrollo Sostenible (ODS) y la Agenda 2030.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://www.elmeetingpoint.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.team-building-sostenibilidad.com/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.team-building-sostenibilidad.com//images/change-team-building-sostenibilidad.webp",
+        "width": 2000,
+        "height": 1335
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.team-building-sostenibilidad.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.team-building-sostenibilidad.com/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Change - Team Building Sostenibilidad",
+      "provider": {
+        "@type": "Organization",
+        "name": "Elmeetingpoint",
+        "url": "https://www.elmeetingpoint.com"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "España"
+        },
+        {
+          "@type": "Place",
+          "name": "Barcelona",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 41.3851,
+            "longitude": 2.1734
+          }
+        }
+      ],
+      "description": "Actividad experiencial de team building sostenible para empresas, basada en los Objetivos de Desarrollo Sostenible (ODS) y la Agenda 2030. CHANGE promueve la colaboración, la adaptación al cambio y la toma de decisiones en entornos dinámicos. Está dirigida a equipos que afrontan procesos de transformación, incertidumbre o que desean fortalecer sus valores colectivos. La dinámica se adapta a grupos de diferentes tamaños y puede personalizarse según los objetivos de cada organización. No requiere material técnico ni espacio específico, y está diseñada para desarrollarse tanto en interior como al aire libre.",
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.elmeetingpoint.com/#organization",
+      "name": "Elmeetingpoint",
+      "url": "https://www.elmeetingpoint.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.elmeetingpoint.com/images/logo/elmeetingpoint.png",
+        "width": 1437,
+        "height": 392
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+34 623 999 389",
+        "contactType": "Customer Service",
+        "areaServed": "ES",
+        "availableLanguage": ["es", "en", "ca"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es exactamente la actividad CHANGE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CHANGE es una experiencia vivencial basada en los Objetivos de Desarrollo Sostenible. Sumerge al equipo en situaciones de cambio inesperado que requieren adaptación, reorganización y toma de decisiones en tiempo real. Invita a reflexionar sobre cómo afrontar retos globales desde la realidad del equipo o empresa, con una mirada sostenible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es una actividad competitiva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, el objetivo no es competir, sino colaborar. CHANGE pone el foco en la adaptación, la acción conjunta y la respuesta colectiva. Permite entender el cambio como motor de innovación y sostenibilidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura la actividad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entre 2 y 3 horas, incluyendo la reflexión final. La duración puede ajustarse según las necesidades del grupo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es el número ideal de participantes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entre 12 y 40 personas es lo más habitual. Funciona también con grupos reducidos (mín. 5) y puede adaptarse a grupos grandes creando dos mundos paralelos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede realizar la actividad y qué se necesita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se puede hacer en interior o exterior, siempre que haya suficiente espacio para moverse y trabajar en grupo. No se requiere material técnico específico, y nosotros proporcionamos todo lo necesario. En exteriores, debe tenerse en cuenta la climatología."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es una actividad física?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es activa, pero no requiere esfuerzo físico. Apta para todos los públicos, sin restricciones físicas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay una parte de reflexión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, es una parte fundamental. Al finalizar, se conecta la experiencia con la realidad del equipo, sus valores y los retos actuales. Se hace también una lectura en clave de sostenibilidad y ODS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿A qué tipo de equipos va dirigida la actividad y se puede adaptar a sus necesidades?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La actividad está pensada para equipos que atraviesan procesos de cambio, trabajan en entornos de incertidumbre o desean fortalecer su capacidad de adaptación y trabajo conjunto. Es especialmente adecuada para organizaciones interesadas en sostenibilidad e impacto social. Además, puede personalizarse según los objetivos y características de cada empresa, incluyendo retos específicos, lenguaje adaptado o un cierre estratégico alineado con su realidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué consiste la Agenda 2030?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La Agenda 2030 es un plan de acción global impulsado por Naciones Unidas. Establece 17 Objetivos de Desarrollo Sostenible (ODS) para erradicar la pobreza, proteger el planeta y garantizar el bienestar para todos antes del año 2030."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo pueden contribuir las empresas a los ODS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adoptando prácticas responsables alineadas con los ODS. Esto incluye desde políticas internas sostenibles hasta iniciativas de impacto social. Integrar los ODS en la cultura de empresa fortalece la reputación y el compromiso del equipo."
+          }
+        }
+      ]
+    }
+  ]
+}

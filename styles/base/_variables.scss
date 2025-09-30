@@ -1,0 +1,50 @@
+:root {
+  --primary-color: #3758f9;
+  --primary-color-light: #d7defe;
+  --secondary-color: #ffbd59;
+  --secondary-color-light: #ffbc57e6;
+  --title-color: #000;
+  --text-color: rgb(99, 115, 129);
+  --bg-color: #fff;
+  --bg-color-light: #f9fafb;
+  --widget-color: #f3f4f6;
+  --color-white: #fff;
+  --color-black: #000;
+
+  --border-radius: 28px;
+  --border-radius-sm: 6px;
+  --box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+
+  --h1-font-size: 3rem; /* 48px */
+  --h2-font-size: 2.5rem; /* 40px */
+  --h3-font-size: 1.5rem; /* 24px */
+
+  --xxl-font-size: 4.5rem; /* 72px */
+  --xl-font-size: 3rem; /* 48px */
+  --l-font-size: 2rem; /* 32px */
+  --font-size: 1rem; /* 16px */
+  --sm-font-size: 0.875rem; /* 14px */
+  --xs-font-size: 0.75rem; /* 12px */
+
+  --font-family: "Inter", sans-serif;
+  --font-family-bold: "Inter", sans-serif;
+
+  --container-width: 1200px;
+
+  @media screen and (max-width: 53.125em) {
+    --h1-font-size: 2.5rem;
+    --h2-font-size: 2rem;
+    --h3-font-size: 1.25rem;
+  }
+}
+
+/* UTILITIES */
+.u-text-align-center {
+  text-align: center;
+}
+.u-justify-center {
+  justify-content: center;
+}
+.u-margin-bottom-1 {
+  margin-bottom: 1rem;
+}

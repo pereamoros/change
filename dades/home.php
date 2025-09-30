@@ -1,68 +1,110 @@
 <?php
-    if($idioma == "cat") {
-        include_once(BASE_PATH.'/content/ca_home.php');
-    } else if($idioma == "esp") {
-        include_once(BASE_PATH.'/content/es_home.php');
-    }
+include_once(BASE_PATH . '/dades/icons.php');
 
-    $missio_visio = [
+if ($idioma == "esp") {
+    include_once(BASE_PATH . '/content/es_home.php');
+} else if ($idioma == "eng") {
+    include_once(BASE_PATH . '/content/en_home.php');
+}
+
+$hero = [
+    'h1' => $h1,
+    'p' => $hero_p,
+    'cta' => $hero_cta
+];
+
+$what = [
+    'span' => $what_span,
+    'h2' => $what_h2,
+    'p' => $what_p,
+    'content' => $what_content,
+    'img-alt' => $what_img_alt,
+    'aria-label' => $what_aria_label
+];
+
+$how = [
+    'span' => $how_span,
+    'h2' => $how_h2,
+    'content' => $how_content,
+    'images' => $how_images
+];
+
+$video = [
+    'h2' => $video_h2,
+    'p' => $video_p,
+    'video' => $video_source,
+    'cta' => $video_cta
+];
+
+$why = [
+    'span' => $why_span,
+    'h2' => $why_h2,
+    'content' => [
         [
-            'h3' => $missio_h3,
-            'text' => $missio_text
+            'svg' => $svg_world,
+            'title' => $why_content[0]['title'],
+            'text' => $why_content[0]['text']
         ],
         [
-            'h3' => $visio_h3,
-            'text' => $visio_text
+            'svg' => $svg_recycle,
+            'title' => $why_content[1]['title'],
+            'text' => $why_content[1]['text']
+        ],
+        [
+            'svg' => $svg_sprout,
+            'title' => $why_content[2]['title'],
+            'text' => $why_content[2]['text']
+        ],
+        [
+            'svg' => $svg_arrows,
+            'title' => $why_content[3]['title'],
+            'text' => $why_content[3]['text']
+        ],
+        [
+            'svg' => $svg_fun,
+            'title' => $why_content[4]['title'],
+            'text' => $why_content[4]['text']
+        ],
+        [
+            'svg' => $svg_badge,
+            'title' => $why_content[5]['title'],
+            'text' => $why_content[5]['text']
         ]
-    ];
+    ]
+];
 
-    $allo_que_ens_mou = [
+$faq = [
+    'span' => $faq_span,
+    'h2' => $faq_h2,
+    'p' => $faq_p,
+    'column-1' => $faq_content_1,
+    'column-2' => $faq_content_2
+];
+
+$reviews = [
+    'span' => $reviews_span,
+    'h2' => $reviews_h2,
+    'p' => $reviews_p,
+    'reviews' => $reviews_content
+];
+
+$contact = [
+    'h2' => $contact_h2,
+    'p' => $contact_p,
+    'span' => $contact_span,
+    'form' => $contact_form,
+    'content' => [
         [
-            'h3' => $lideratge_h3,
-            'text' => $lideratge_text,
-            'svg' => '<svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"  stroke-linejoin="round"><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /></svg>'
+            'svg' => $svg_phone,
+            'title' => $contact_content_1['title'],
+            'text' => $contact_content_1['text']
         ],
         [
-            'h3' => $cooperacio_h3,
-            'text' => $cooperacio_text,
-            'svg' => '<svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /><path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /></svg>'
-        ],
-        [
-            'h3' => $conscienciacio_h3,
-            'text' => $conscienciacio_text,
-            'svg' => '<svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8a5 5 0 0 1 0 8" /><path d="M17.7 5a9 9 0 0 1 0 14" /><path d="M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5" /></svg>'
-        ],
-        [
-            'h3' => $feminisme_h3,
-            'text' => $feminisme_text,
-            'svg' => '<svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7l-18 0" /><path d="M18 10l3 -3l-3 -3" /><path d="M6 20l-3 -3l3 -3" /><path d="M3 17l18 0" /></svg>'
-        ],
-        [
-            'h3' => $sostenibilitat_h3,
-            'text' => $sostenibilitat_text,
-            'svg' => '<svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chart-pie"><path d="M10 3.2a9 9 0 1 0 10.8 10.8a1 1 0 0 0 -1 -1h-6.8a2 2 0 0 1 -2 -2v-7a.9 .9 0 0 0 -1 -.8" /><path d="M15 3.5a9 9 0 0 1 5.5 5.5h-4.5a1 1 0 0 1 -1 -1v-4.5" /></svg>'
-        ],
-        [
-            'h3' => $justicia_h3,
-            'text' => $justicia_text,
-            'svg' => '<svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M7 20l10 0" /><path d="M6 6l6 -1l6 1" /><path d="M12 3l0 17" /><path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" /><path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" /></svg>'
+            'svg' => $svg_mail,
+            'title' => $contact_content_2['title'],
+            'text' => $contact_content_2['text']
         ]
-    ];
+    ]
+];
 
-    $impacte = [
-        [
-            'h3'=> $projectes_h3,
-            'num'=> '5'
-        ],
-        [
-            'h3'=> $persones_h3,
-            'num'=> '16.100'
-        ],
-        [
-            'h3'=> $socies_h3,
-            'num'=> '102'
-        ]
-    ];
-
-    
 ?>

@@ -1,4 +1,6 @@
 User-agent: *
-Allow: /
+Disallow: /js/
+Disallow: /styles/
+Disallow: /ajax-controllers/
 
-Sitemap: https://www.petitsdetalls.org/sitemap.xml
+Sitemap: https://www.team-building-sostenibilidad.com/sitemap.xml

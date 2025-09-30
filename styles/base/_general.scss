@@ -1,0 +1,27 @@
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+}
+
+main {
+  min-height: 80vh;
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  @media (max-width: 53.125em) {
+    padding: 0 2rem;
+  }
+}
+
+section {
+  padding-top: 120px;
+  padding-bottom: 70px;
+  @media (max-width: 53.125em) {
+    padding-top: 80px;
+  }
+}

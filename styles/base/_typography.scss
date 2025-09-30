@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+b {
+  font-weight: 700;
+}
+
+.text p:not(:last-child) {
+  margin-bottom: 1.5rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-family);
+  color: var(--title-color);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--h1-font-size);
+  color: var(--primary-color);
+}
+
+h2 {
+  font-size: var(--h2-font-size);
+}
+
+h3 {
+  font-size: var(--h3-font-size);
+}
+
+.header {
+  margin-bottom: 80px;
+  span {
+    display: block;
+    font-size: 18px;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  h2 {
+    margin-bottom: 1rem;
+  }
+}
+
+.policies-text {
+  p:not(:last-child) {
+    margin-bottom: 1.5rem;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--primary-color);
+    margin: 2rem 0;
+  }
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+}

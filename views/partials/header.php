@@ -3,8 +3,12 @@
     <div class="header__content">
         
         <div class="header__logo">
-            <a href="/" title="Pàgina d'inici de Petits Detalls">
-                <img src="/images/logo-petits-detalls.png" alt="Logo de Petits Detalls">
+            <a href="/" title="Pàgina d'inici">
+                <?php if(file_exists("/image/logo.png")):?>
+                    <img src="/images/logo.png" alt="Logo">
+                <?php else: ?>
+                    <span>Logo</span>
+                <?php endif; ?>
             </a>
             
             <div class="nav-toggle">
